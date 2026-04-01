@@ -1,0 +1,77 @@
+body {
+    /* Seleciona o corpo inteiro da página para aplicar os estilos gerais. */
+    font-family: Arial, sans-serif;
+    /* Define a fonte principal como Arial e, se ela não existir, usa outra fonte sem serifa. */
+    margin: 5px;
+    /* Cria um espaço externo de 5 pixels ao redor da página. */
+    padding: 20px;
+    /* Cria um espaço interno de 20 pixels entre a borda da página e o conteúdo. */
+    background-color: #000000e1;
+    /* Define um fundo cinza claro para a página. */
+}
+/* Fecha o bloco de estilos do body. */
+
+h1 {
+    /* Seleciona todos os elementos h1 para aplicar os estilos específicos. */
+    color: #56ffbe;
+    /* Define a cor do texto como branco. */
+    text-align: center;
+    /* Centraliza o texto horizontalmente. */
+}
+/* Fecha o bloco de estilos do h1. */
+
+p {
+    /* Seleciona todos os elementos p para aplicar os estilos específicos. */
+    color: #ffffff;
+    /* Define a cor do texto como branco. */
+    font-size: 18px;
+    /* Define o tamanho da fonte para 18 pixels. */
+    line-height: 1.5;
+    /* Define a altura da linha para 1.5 vezes o tamanho da fonte, melhorando a legibilidade. */
+}
+/* Fecha o bloco de estilos do p. */
+
+button {
+    /* Seleciona todos os elementos button para aplicar os estilos específicos. */
+    background-color: #ffffff;
+    /* Define a cor de fundo do botão como branco. */
+    color: #000000;
+    /* Define a cor do texto do botão como preto. */
+    border: none;
+    /* Remove a borda padrão do botão. */
+    padding: 5px 5px;
+    /* Adiciona um preenchimento interno de 10 pixels na vertical e 20 pixels na horizontal. */
+    cursor: pointer;
+    /* Altera o cursor para indicar que o elemento é clicável. */
+}
+/* Fecha o bloco de estilos do button. */
+
+button:hover {
+    /* Aplica estilos adicionais quando o mouse passa sobre o botão. */
+    background-color: #56ffbe;
+    /* Altera a cor de fundo do botão para um tom de verde claro quando o mouse está sobre ele. */
+    color: #000000;
+    /* Mantém a cor do texto do botão como preto. */
+}
+/* Fecha o bloco de estilos do button:hover. */
+
+input {
+    /* Seleciona todos os elementos input para aplicar os estilos específicos. */
+    padding: 5px;
+    /* Adiciona um preenchimento interno de 5 pixels em todos os lados do campo de entrada. */
+    border: 1px solid #ffffff;
+    /* Define uma borda cinza clara ao redor do campo de entrada. */
+    border-radius: 4px;
+    /* Adiciona cantos arredondados à borda do campo de entrada. */
+}
+/* Fecha o bloco de estilos do input. */
+
+input:focus {
+    /* Aplica estilos adicionais quando o campo de entrada está em foco (clicado ou selecionado). */
+    border-color: #56ffbe;
+    /* Altera a cor da borda para um tom de verde claro quando o campo de entrada está em foco. */
+    outline: none;
+    /* Remove a borda de foco padrão do navegador. */
+}
+/* Fecha o bloco de estilos do input:focus. */
+
